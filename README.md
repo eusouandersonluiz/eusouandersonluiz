@@ -87,3 +87,19 @@ Construo sistemas que unem produto, automação e inteligência artificial. Squa
 **Infra & Entrega** — Cloudflare Workers e D1 como plataforma padrão, Docker onde faz sentido, GitHub Actions para CI e deploy. Menos servidor para cuidar, mais produto no ar.
 
 **Liderança Técnica** — Arquitetura, padrões de código e decisão de stack para times que precisam entregar rápido sem virar dívida técnica.
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eusouandersonluiz&theme=tokyonight" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=eusouandersonluiz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eusouandersonluiz&theme=tokyonight" alt="Linguagens por commit" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=eusouandersonluiz&theme=tokyonight&utcOffset=-3" alt="Horário produtivo" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eusouandersonluiz&theme=tokyonight" alt="Contribuições" />
+</p>
