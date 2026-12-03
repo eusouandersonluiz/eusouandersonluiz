@@ -93,13 +93,12 @@ Construo sistemas que unem produto, automação e inteligência artificial. Squa
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eusouandersonluiz&theme=tokyonight" alt="GitHub Stats" />
-  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=eusouandersonluiz&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=eusouandersonluiz&theme=dark&bg_color=000000&title_color=ffffff&text_color=a0a0a0&icon_color=ffffff&chart_color=d0d0d0&border_color=333333" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=eusouandersonluiz&background=000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a0a0a0&dates=777777&stroke=333333&border=333333" alt="GitHub Streak" />
 </p>
 <p align="center">
-  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=eusouandersonluiz&theme=tokyonight" alt="Linguagens por commit" />
-  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=eusouandersonluiz&theme=tokyonight&utcOffset=-3" alt="Horário produtivo" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eusouandersonluiz&theme=dark&bg_color=000000&title_color=ffffff&text_color=a0a0a0&icon_color=ffffff&chart_color=d0d0d0&border_color=333333" alt="Contribuições" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=eusouandersonluiz&theme=tokyonight" alt="Contribuições" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=eusouandersonluiz&utcOffset=-3&theme=dark&bg_color=000000&title_color=ffffff&text_color=a0a0a0&icon_color=ffffff&chart_color=d0d0d0&border_color=333333" alt="Horário produtivo" />
 </p>
